@@ -4,12 +4,53 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Our Story</title>
+  <script>
+    // Date gate: unlock ONLY on Feb 14, 2026 (local device date).
+    (function () {
+      try {
+        var d = new Date();
+        var unlocked = (d.getFullYear() === 2026 && d.getMonth() === 1 && d.getDate() === 14);
+        if (!unlocked) document.documentElement.dataset.valentineLocked = "1";
+      } catch (_) { /* noop */ }
+    })();
+  </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Caveat:wght@400;500;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+
+  <!-- ========== DATE GATE (locks site unless it's Feb 14, 2026) ========== -->
+  <div id="date-gate" role="dialog" aria-modal="true" aria-labelledby="gate-title" aria-describedby="gate-sub">
+    <div class="gate-bg" aria-hidden="true"></div>
+    <div class="gate-card">
+      <p class="gate-eyebrow">This page is a surprise.</p>
+      <h1 class="gate-title" id="gate-title">Come back on Feb 14, 2026 &#10084;</h1>
+      <p class="gate-sub" id="gate-sub">Until then, the story is locked. (No peeking. I&rsquo;m watching.)</p>
+
+      <div class="gate-countdown" aria-label="Countdown to Feb 14, 2026">
+        <div class="gate-unit">
+          <span class="gate-num" id="cd-days">00</span>
+          <span class="gate-label">days</span>
+        </div>
+        <div class="gate-unit">
+          <span class="gate-num" id="cd-hours">00</span>
+          <span class="gate-label">hours</span>
+        </div>
+        <div class="gate-unit">
+          <span class="gate-num" id="cd-mins">00</span>
+          <span class="gate-label">mins</span>
+        </div>
+        <div class="gate-unit">
+          <span class="gate-num" id="cd-secs">00</span>
+          <span class="gate-label">secs</span>
+        </div>
+      </div>
+
+      <p class="gate-joke" id="gate-joke">Calibrating romance levels…</p>
+    </div>
+  </div>
 
   <!-- ========== DESKTOP ONLY (small screens) ========== -->
   <div id="desktop-only" aria-hidden="true">

@@ -3,6 +3,70 @@
    GSAP 3 + ScrollTrigger + Particles + Lightbox
    ================================================ */
 
+// ------------------------------------------------
+// DATE GATE (unlock ONLY on Feb 14, 2026)
+// ------------------------------------------------
+function isValentineUnlockedToday(d = new Date()) {
+  return (d.getFullYear() === 2026 && d.getMonth() === 1 && d.getDate() === 14);
+}
+
+const __VALENTINE_UNLOCKED__ = isValentineUnlockedToday();
+
+if (!__VALENTINE_UNLOCKED__) {
+  // Ensure the CSS gate is active even if the inline <head> script was removed.
+  document.documentElement.dataset.valentineLocked = '1';
+
+  function pad2(n) { return String(n).padStart(2, '0'); }
+  function setText(id, text) {
+    const el = document.getElementById(id);
+    if (el) el.textContent = text;
+  }
+
+  function initDateGate() {
+    const target = new Date(2026, 1, 14, 0, 0, 0, 0); // local time
+    const jokes = [
+      'Countdown powered by butterflies and stubbornness.',
+      'I locked it up. For romance. And for drama.',
+      'Please do not negotiate with the timer.',
+      'This is me being patient. It’s not my best skill.',
+      'Current mission: wait. Secondary mission: miss you.',
+      'If you’re reading this early, you owe me one forehead kiss.',
+    ];
+
+    let jokeIdx = 0;
+    const jokeEl = document.getElementById('gate-joke');
+
+    function tick() {
+      const now = new Date();
+      const diffMs = target.getTime() - now.getTime();
+      const clamped = Math.max(0, diffMs);
+      const totalSeconds = Math.floor(clamped / 1000);
+
+      const days = Math.floor(totalSeconds / 86400);
+      const hours = Math.floor((totalSeconds % 86400) / 3600);
+      const mins = Math.floor((totalSeconds % 3600) / 60);
+      const secs = totalSeconds % 60;
+
+      setText('cd-days', String(days));
+      setText('cd-hours', pad2(hours));
+      setText('cd-mins', pad2(mins));
+      setText('cd-secs', pad2(secs));
+
+      if (diffMs <= 0) {
+        if (jokeEl) jokeEl.textContent = 'This page unlocks only on Feb 14, 2026. Not before. Not after. Yes, I’m serious.';
+      } else if (jokeEl && (secs % 7 === 0)) {
+        jokeIdx = (jokeIdx + 1) % jokes.length;
+        jokeEl.textContent = jokes[jokeIdx];
+      }
+    }
+
+    tick();
+    setInterval(tick, 1000);
+  }
+
+  document.addEventListener('DOMContentLoaded', initDateGate);
+} else {
+
 gsap.registerPlugin(ScrollTrigger);
 
 // ------------------------------------------------
@@ -638,3 +702,5 @@ document.getElementById('replay').addEventListener('click', () => {
   hasInitialized = false;
   setTimeout(playIntro, 200);
 });
+
+} // end date gate else
