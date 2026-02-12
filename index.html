@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Story</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Caveat:wght@400;500;600;700&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ========== DESKTOP ONLY (small screens) ========== -->
+  <div id="desktop-only" aria-hidden="true">
+    <div class="desktop-only-card">
+      <h2 class="desktop-only-title">Open this on a laptop</h2>
+      <p class="desktop-only-text">This story is designed for the desktop layout.</p>
+      <p class="desktop-only-tip">Open it on your computer.</p>
+    </div>
+  </div>
+
+  <!-- ========== INTRO OVERLAY ========== -->
+  <div id="intro-overlay">
+    <div class="intro-content">
+      <p class="intro-line" id="intro-1">Hey Pallu...</p>
+      <p class="intro-line" id="intro-2">I tried writing a normal message</p>
+      <p class="intro-line" id="intro-3">I failed</p>
+      <p class="intro-line" id="intro-4">So here’s our little timeline</p>
+      <p class="intro-line" id="intro-5">Scroll when you’re ready</p>
+    </div>
+    <p class="intro-skip">tap anywhere to skip</p>
+    <div class="intro-progress" aria-hidden="true"><span></span></div>
+    <div class="intro-hearts">
+      <span class="fheart" style="--x:8%;--d:6s;--del:0s">&#10084;</span>
+      <span class="fheart" style="--x:20%;--d:8s;--del:1s">&#10084;</span>
+      <span class="fheart" style="--x:35%;--d:7s;--del:.5s">&#10084;</span>
+      <span class="fheart" style="--x:52%;--d:9s;--del:2s">&#10084;</span>
+      <span class="fheart" style="--x:70%;--d:6.5s;--del:1.5s">&#10084;</span>
+      <span class="fheart" style="--x:88%;--d:8s;--del:.8s">&#10084;</span>
+    </div>
+  </div>
+
+  <!-- ========== CURSOR SPARKLE LAYER ========== -->
+  <div id="sparkle-layer"></div>
+
+  <!-- ========== AMBIENT BACKGROUND LAYERS ========== -->
+  <div id="bg-ribbons" aria-hidden="true"></div>
+  <div id="ground" aria-hidden="true"></div>
+  <div id="center-heart" aria-hidden="true">&hearts;</div>
+  <div id="confetti" aria-hidden="true"></div>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">a small thing for my favorite person</p>
+      <h1 class="hero-title">Our Story</h1>
+      <p class="hero-subtitle">a decade of us (and bad selfies)</p>
+      <button class="hero-sound-hint" id="sound-toggle" aria-pressed="false" type="button">
+        Turn sound on for a better experience
+      </button>
+    </div>
+    <div class="scroll-indicator">
+      <span>scroll</span>
+      <svg width="20" height="30" viewBox="0 0 20 30" fill="none"><path d="M10 0 L10 26 M2 20 L10 28 L18 20" stroke="currentColor" stroke-width="2"/></svg>
+    </div>
+  </section>
+
+  <!-- ========== FLOATING PARTICLES LAYER ========== -->
+  <div id="particles" aria-hidden="true"></div>
+
+  <!-- ========== TIMELINE ========== -->
+  <section class="timeline-section" id="timeline">
+    <div class="timeline-line"></div>
+
+    <!-- ——— CHAPTER 1: The Potato Camera Era ——— -->
+    <div class="chapter-header" data-emoji="&#128248;">
+      <span class="chapter-year">~2015</span>
+      <h2 class="chapter-title">The Potato Camera Era</h2>
+      <p class="chapter-sub">When pixels were optional and feelings were mandatory</p>
+    </div>
+
+    <div class="timeline-item left">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card" data-sticker="&#128580;">
+        <div class="photo-frame">
+          <img src="images/web/IMG-20220808-WA0040.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="card-caption">
+          <p class="card-text">The first time I came to your home — butterflies in my stomach, and the most tragic hairstyle of my life. You still smiled at me anyway. That was my first clue I was safe with you.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item right">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card" data-sticker="&#129505;">
+        <div class="photo-frame">
+          <img src="images/web/IMG-20220808-WA0037.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="card-caption">
+          <p class="card-text">And you still let me come again. This time you put on my hat like it belonged to you… which, honestly, it did. You looked cooler in it than I ever will.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fun interstitial -->
+    <div class="interstitial fade-up">
+      <p class="inter-text">Relationship Level: <strong>&#127793; Seedling</strong></p>
+    </div>
+
+    <!-- ——— CHAPTER 2: We Kept Showing Up ——— -->
+    <div class="chapter-header" data-emoji="&#128247;">
+      <span class="chapter-year">~2019-20</span>
+      <h2 class="chapter-title">We Kept Showing Up</h2>
+      <p class="chapter-sub">The camera got better. The poses? Not so much.</p>
+    </div>
+
+    <div class="timeline-item left">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card" data-sticker="&#128151;">
+        <div class="photo-frame">
+          <img src="images/web/IMG-20220808-WA0034.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="card-caption">
+          <p class="card-text">Somewhere between hat theft and accidental matching outfits, we quietly started becoming a team. The universe was shipping us hard.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item right">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card" data-sticker="&#129418;">
+        <div class="photo-frame">
+          <img src="images/web/IMG-20220808-WA0036.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="card-caption">
+          <p class="card-text">Varanasi zoo day. You were excited about the animals, and I was excited about you. Even the monkeys looked like they were judging how cute we were.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item left">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card" data-sticker="&#9996;&#65039;">
+        <div class="photo-frame">
+          <img src="images/web/IMG-20220808-WA0042.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="card-caption">
+          <p class="card-text">Then came the winter vibes — your peace sign, my dramatic scarf, and both of us pretending we weren’t falling even harder.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item right">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card" data-sticker="&#9968;&#65039;">
+        <div class="photo-frame">
+          <img src="images/web/IMG-20230429-WA0024.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="card-caption">
+          <p class="card-text">Our “short trip” that was secretly our first trip. Friends were there, the bike was there… but my favorite part was still every moment next to you on the way to that waterfall.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item left">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card" data-sticker="&#127754;">
+        <div class="photo-frame">
+          <img src="images/web/IMG-20230429-WA0025.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="card-caption">
+          <p class="card-text">And the waterfall payoff. Wind, water, and that feeling like: yep, I want a lifetime of trips with you — even the messy, bumpy, bike-ride ones.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fun interstitial -->
+    <div class="interstitial fade-up">
+      <p class="inter-text">Relationship Level: <strong>&#127793; Growing</strong></p>
+      <div class="fun-stats fade-up">
+        <div class="stat"><span class="stat-num" data-target="2">0</span><span class="stat-label">cities explored</span></div>
+        <div class="stat"><span class="stat-num" data-target="47">0</span><span class="stat-label">inside jokes created</span></div>
+        <div class="stat"><span class="stat-num" data-target="999">0</span><span class="stat-label">times you made me smile</span></div>
+      </div>
+    </div>
+
+    <!-- ——— CHAPTER 3: Main Character Energy ——— -->
+    <div class="chapter-header" data-emoji="&#128171;">
+      <span class="chapter-year">2022-23</span>
+      <h2 class="chapter-title">Main Character Energy</h2>
+      <p class="chapter-sub">We finally figured out lighting and angles</p>
+    </div>
+
+    <div class="timeline-item right">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card" data-sticker="&#129315;">
+        <div class="photo-frame">
+          <img src="images/web/IMG-20221223-WA0031.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="card-caption">
+          <p class="card-text">Our favourite restaurant. You sitting there, me ordering pasta like it’s a love language. I come for the food, but I stay because it’s always better with you.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item left">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card" data-sticker="&#128526;">
+        <div class="photo-frame">
+          <img src="images/web/IMG-20231210-WA0162.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="card-caption">
+          <p class="card-text">Outside the same place again — visit number: we’ve lost count. Same comfort, same “one more photo,” same us.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- ——— CHAPTER 4: This Is Our Year ——— -->
+    <div class="chapter-header" data-emoji="&#128293;">
+      <span class="chapter-year">2024</span>
+      <h2 class="chapter-title">This Is Our Year</h2>
+      <p class="chapter-sub">When we stopped being awkward and started being annoyingly cute</p>
+    </div>
+
+    <div class="timeline-item right">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card" data-sticker="&#127769;">
+        <div class="photo-frame">
+          <img src="images/web/IMG-20230425-WA0012.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="card-caption">
+          <p class="card-text">Golf day. You couldn’t hit a single one… until your last shot — your first proper shot — and you jumped like you’d won a trophy. I swear I fell for you all over again in that jump.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item left">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card" data-sticker="&#128131;">
+        <div class="photo-frame">
+          <img src="images/web/IMG_20240217_222525110_HDR.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="card-caption">
+          <p class="card-text">A completely casual moment in my room, and you taking the weirdest, cutest selfie like it’s your job. You make ordinary days feel like memories.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item right">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card" data-sticker="&#128248;">
+        <div class="photo-frame">
+          <img src="images/web/IMG_20240317_143148776_HDR_AE.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="card-caption">
+          <p class="card-text">You smiling like it’s effortless, me trying (and failing) to act all “too cool.” The truth is I start smiling the second you look at me.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item left">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card" data-sticker="&#10024;">
+        <div class="photo-frame">
+          <img src="images/web/IMG_20240406_231218501_MF_PORTRAIT.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="card-caption">
+          <p class="card-text">This was the day I finally started wearing half-shirts — after you recommended it for the hundredth time. You were so proud, like you personally upgraded my entire vibe.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item right">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card" data-sticker="&#127801;">
+        <div class="photo-frame">
+          <img src="images/web/IMG-20240809-WA0007.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="card-caption">
+          <p class="card-text">Flowers? Check. Chocolate? Check. Me not knowing what to do with my hands? Also check. You’re the confident one — I’m just happily being your +1.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fun interstitial -->
+    <div class="interstitial fade-up">
+      <p class="inter-text">Relationship Level: <strong>&#128293; On Fire</strong></p>
+      <div class="fun-stats fade-up">
+        <div class="stat"><span class="stat-num" data-target="5">0</span><span class="stat-label">cities explored</span></div>
+        <div class="stat"><span class="stat-num" data-target="284">0</span><span class="stat-label">inside jokes</span></div>
+        <div class="stat"><span class="stat-num" data-target="1">0</span><span class="stat-label">heart completely stolen</span></div>
+      </div>
+    </div>
+
+    <!-- ——— CHAPTER 5: Unstoppable ——— -->
+    <div class="chapter-header" data-emoji="&#128640;">
+      <span class="chapter-year">2025</span>
+      <h2 class="chapter-title">Unstoppable</h2>
+      <p class="chapter-sub">Same energy, upgraded adventures, matching outfits (you plan them, I obey)</p>
+    </div>
+
+    <div class="timeline-item left">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card" data-sticker="&#128049;">
+        <div class="photo-frame">
+          <img src="images/web/IMG_20250227_220428839_HDR.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="card-caption">
+          <p class="card-text">Burger mission at your favourite spot. You, the hardcore burger fan. Me, pretending I’m judging the burger too… while actually just watching you enjoy it.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item right">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card" data-sticker="&#128108;">
+        <div class="photo-frame">
+          <img src="images/web/IMG-20250612-WA0246.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="card-caption">
+          <p class="card-text">MATCHING. SHIRTS. We “didn’t plan it.” (You absolutely planned it.) And I’d still wear anything if it meant matching you.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item left">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card" data-sticker="&#129409;">
+        <div class="photo-frame">
+          <img src="images/web/20251003_065717.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="card-caption">
+          <p class="card-text">Jungle safari mode. You with the explorer energy, me with the heart eyes. The wildlife was cool, but you were still the main attraction.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item right">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card" data-sticker="&#128588;">
+        <div class="photo-frame">
+          <img src="images/web/20251101_022603.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="card-caption">
+          <p class="card-text">One of my classic moments of doing something weird and pretending it’s completely normal. You laughed, I pretended I planned it. Your laughter makes every moment feel lighter.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item left">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card" data-sticker="&#128591;">
+        <div class="photo-frame">
+          <img src="images/web/20251109_124700.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="card-caption">
+          <p class="card-text">Rishikesh resort days. We didn’t even go to a temple — the hotel gave us the whole “blessing” vibe, and we just went with it. You looked so peaceful, and I felt ridiculously lucky.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item right">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card" data-sticker="&#128293;">
+        <div class="photo-frame">
+          <img src="images/web/20251109_231058.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="card-caption">
+          <p class="card-text">Same trip, same resort — bonfire warmth, cozy hoodie energy, and the kind of happiness that has nothing to do with the fire.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item left">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card" data-sticker="&#129303;">
+        <div class="photo-frame">
+          <img src="images/web/20251110_002451.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="card-caption">
+          <p class="card-text">Also Rishikesh: sharing a hoodie, sharing a blanket, sharing that quiet comfort where we don’t need words to feel close.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item right">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card" data-sticker="&#127946;">
+        <div class="photo-frame">
+          <img src="images/web/20251110_131123.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="card-caption">
+          <p class="card-text">POOL DAY in Rishikesh. I know how to swim… but I absolutely failed at teaching you. So you grabbed the tube, started enjoying, and then refused to come out. I love you most when you’re this happy.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="timeline-item left">
+      <div class="timeline-dot"></div>
+      <div class="timeline-card" data-sticker="&#127747;">
+        <div class="photo-frame">
+          <img src="images/web/20251204_002418.jpg" alt="" loading="lazy" decoding="async" />
+        </div>
+        <div class="card-caption">
+          <p class="card-text">Rooftop lights and that soft breeze — one of those moments that wasn’t a “plan,” just a memory. I love how we can turn anything into something I’ll miss later.</p>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ========== FINALE ========== -->
+  <section class="finale" id="finale">
+    <div class="finale-content">
+      <div class="finale-wish">
+        <h2 class="wish-title">Happy Valentine&rsquo;s Day</h2>
+        <p class="wish-sub">Here&rsquo;s to a million more photos, a thousand more adventures,<br/>and infinite reasons to laugh together.</p>
+        <div class="wish-heart-container">
+          <span class="wish-heart">&hearts;</span>
+        </div>
+      </div>
+      <button class="replay-btn" id="replay">
+        <span>Watch it again</span>
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M2 8a6 6 0 1 1 1.76 4.24" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/><path d="M2 12V8h4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+    <div class="finale-hearts" id="finale-hearts"></div>
+  </section>
+
+  <!-- ========== LIGHTBOX ========== -->
+  <div id="lightbox" class="lightbox">
+    <button class="lb-close" aria-label="Close">&times;</button>
+    <img class="lb-img" src="" alt="" />
+  </div>
+
+  <div id="yt-music" aria-hidden="true">
+    <iframe
+      id="yt-music-iframe"
+      width="1"
+      height="1"
+      title="Background music"
+      frameborder="0"
+      allow="autoplay; encrypted-media; picture-in-picture"
+      allowfullscreen
+    ></iframe>
+  </div>
+
+  <!-- ========== SCRIPTS ========== -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
